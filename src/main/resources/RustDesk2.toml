@@ -1,0 +1,14 @@
+rendezvous_server = 'rs-ny.rustdesk.com:21116'
+nat_type = 1
+serial = 0
+unlock_pin = ''
+trusted_devices = '00rJ9zdWnpbXNL04FzQjPHl44k'
+
+[options]
+api-server = 'https://64.255.25.124'
+local-ip-addr = '192.168.31.144'
+custom-rendezvous-server = '64.255.25.124'
+privacy-mode-impl-key = 'privacy_mode_impl_exclude_from_capture'
+av1-test = 'Y'
+relay-server = '64.255.25.124'
+key = '3dBRlLU3hT9g4v9QdRB1yz2rjkqrsBtzei2Rl+L5FQQ='
