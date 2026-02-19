@@ -33,12 +33,12 @@ public class WindowsPlatform extends Platform implements PlatformInstaller {
         installButton.setEnabled(false);
         installButton.setText("Установка...");
 
-//        if (!WindowsUtils.isAdmin()) {
-//            installButton.setText("Запрашиваем права...");
-//            this.getComponents().writeLog("Недостаточно прав для установки RustDesk. Откройте приложение от имени администратора.");
-//            RustDeskUiUtility.updateStatus(this.getComponents().getRustDeskInstallUI().getConfigArea().getStatusLabel(), "Недостаточно прав");
-//            return;
-//        }
+        if (!WindowsUtils.isAdmin()) {
+            installButton.setText("Запрашиваем права...");
+            this.getComponents().writeLog("Недостаточно прав для установки RustDesk. Откройте приложение от имени администратора.");
+            RustDeskUiUtility.updateStatus(this.getComponents().getRustDeskInstallUI().getConfigArea().getStatusLabel(), "Недостаточно прав");
+            return;
+        }
 
         if (PlatformUtils.isRustDeskInstalled(WINDOWS_PATH)) {
             this.restartAnimate(10, 100);

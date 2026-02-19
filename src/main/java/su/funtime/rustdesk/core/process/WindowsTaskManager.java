@@ -1,5 +1,7 @@
 package su.funtime.rustdesk.core.process;
 
+import su.funtime.rustdesk.RustDeskInstaller;
+
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.IOException;
@@ -20,21 +22,23 @@ public class WindowsTaskManager {
     public void forceKillRustDeskWindows() {
         try {
             String[] commands = {
-                    "powershell.exe",
-                    "-Command",
-                    "Start-Process cmd -Verb RunAs -ArgumentList '/c taskkill /F /IM rustdesk.exe && taskkill /F /IM rustdesk-service.exe && taskkill /F /IM rustdesk_svc.exe'"
+                    "cmd.exe",
+                    "/c",
+                    "taskkill /F /IM rustdesk.exe && " +
+                            "taskkill /F /IM rustdesk-service.exe && " +
+                            "taskkill /F /IM rustdesk_svc.exe"
             };
 
             ProcessBuilder pb = new ProcessBuilder(commands);
             Process process = pb.start();
 
-            try (BufferedReader reader = new BufferedReader(new InputStreamReader(process.getInputStream()))) {
+            try (BufferedReader reader = new BufferedReader(
+                    new InputStreamReader(process.getInputStream()))) {
                 String line;
                 while ((line = reader.readLine()) != null) {
                     System.out.println(line);
                 }
             }
-
         } catch (IOException exception) {
             exception.printStackTrace();
         }

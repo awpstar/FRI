@@ -1,6 +1,7 @@
 package su.funtime.rustdesk;
 
 import jiconfont.icons.google_material_design_icons.GoogleMaterialDesignIcons;
+import su.funtime.rustdesk.core.process.WindowsTaskManager;
 import su.funtime.rustdesk.ui.config.ConfigArea;
 import su.funtime.rustdesk.ui.components.RustDeskComponents;
 import su.funtime.rustdesk.ui.components.RustDeskInstallUI;
@@ -8,6 +9,7 @@ import su.funtime.rustdesk.ui.models.UiButton;
 
 import javax.swing.*;
 import java.awt.*;
+import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
@@ -45,6 +47,11 @@ public class RustDeskInstaller extends JFrame {
     }
 
     public static void main(String[] args) {
+        if (!isRunningAsAdmin()) {
+            restartAsAdmin();
+            return;
+        }
+
         SwingUtilities.invokeLater(() -> {
             new RustDeskInstaller().setVisible(true);
         });
@@ -65,5 +72,42 @@ public class RustDeskInstaller extends JFrame {
             System.out.println("Resource copied to: " + targetFile);
         }
     }
+
+    private static boolean isRunningAsAdmin() {
+        try {
+            Process process = Runtime.getRuntime().exec("net session");
+            int exitCode = process.waitFor();
+            return exitCode == 0;
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    private static void restartAsAdmin() {
+        try {
+            String jarPath = new File(
+                    RustDeskInstaller.class.getProtectionDomain()
+                            .getCodeSource().getLocation().toURI())
+                    .getPath();
+
+            String[] commands = {
+                    "powershell.exe",
+                    "-WindowStyle", "Hidden",  // Скрываем окно
+                    "-NoProfile",               // Не загружаем профиль
+                    "-Command",
+                    "Start-Process java -Verb RunAs -WindowStyle Hidden -ArgumentList '-jar \"" +
+                            jarPath + "\"'"
+            };
+
+            ProcessBuilder pb = new ProcessBuilder(commands);
+            pb.redirectErrorStream(true);
+
+            Process process = pb.start();
+            System.exit(0);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
 
 }
