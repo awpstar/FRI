@@ -92,17 +92,13 @@ public class RustDeskInstaller extends JFrame {
 
             String[] commands = {
                     "powershell.exe",
-                    "-WindowStyle", "Hidden",  // Скрываем окно
-                    "-NoProfile",               // Не загружаем профиль
-                    "-Command",
-                    "Start-Process java -Verb RunAs -WindowStyle Hidden -ArgumentList '-jar \"" +
-                            jarPath + "\"'"
+                    "-WindowStyle", "Hidden", "-NoProfile", "-Command",
+                    "Start-Process java -Verb RunAs -WindowStyle Hidden -ArgumentList '-jar \"" + jarPath + "\"'"
             };
 
-            ProcessBuilder pb = new ProcessBuilder(commands);
-            pb.redirectErrorStream(true);
-
-            Process process = pb.start();
+            ProcessBuilder processBuilder = new ProcessBuilder(commands);
+            processBuilder.redirectErrorStream(true);
+            Process process = processBuilder.start();
             System.exit(0);
         } catch (Exception e) {
             e.printStackTrace();
