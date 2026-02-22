@@ -49,9 +49,7 @@ public class WindowsUtils {
             Files.createDirectories(tempPath);
         }
 
-        String downloadUrl = "https://github.com/rustdesk/rustdesk/releases/download/" +
-                rustdeskVersion + "/rustdesk-" + rustdeskVersion + "-x86_64.exe";
-
+        String downloadUrl = "https://github.com/rustdesk/rustdesk/releases/download/" + rustdeskVersion + "/rustdesk-" + rustdeskVersion + "-x86_64.exe";
         URL url = new URL(downloadUrl);
         HttpURLConnection connection = (HttpURLConnection) url.openConnection();
 

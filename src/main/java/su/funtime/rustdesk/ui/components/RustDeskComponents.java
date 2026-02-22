@@ -51,8 +51,8 @@ public class RustDeskComponents {
             ConfigArea configArea = rustDeskInstallUI.getConfigArea();
 
             try {
-                RustDeskUiUtility.updateStatus(configArea.getStatusLabel(), "Checking for latest version...");
-                this.writeLog("Checking for latest RustDesk version...");
+                RustDeskUiUtility.updateStatus(configArea.getStatusLabel(), "Загрузка...");
+                this.writeLog("Проверяем последнюю версию RustDesk...");
 
                 URL url = new URL("https://github.com/rustdesk/rustdesk/releases/latest");
                 HttpURLConnection connection = (HttpURLConnection) url.openConnection();

@@ -147,6 +147,21 @@ public class WindowsPlatform extends Platform implements PlatformInstaller {
             while (this.getCurrentProgress() < 100) {
                 if (!this.thread.isCancelled() && this.getCurrentProgress() >= 100) {
                     this.safeStart();
+                    this.getComponents().writeLog("--------------------");
+                    this.getComponents().writeLog(
+                            ",------.,--. ,--.,--.  ,--.,--------.,--.,--.   ,--.,------. \n" +
+                            "|  .---'|  | |  ||  ,'.|  |'--.  .--'|  ||   `.'   ||  .---' \n" +
+                            "|  `--, |  | |  ||  |' '  |   |  |   |  ||  |'.'|  ||  `--,  \n" +
+                            "|  |`   '  '-'  '|  | `   |   |  |   |  ||  |   |  ||  `---. \n" +
+                            "`--'     `-----' `--'  `--'   `--'   `--'`--'   `--'`------'"
+                    );
+                    this.getComponents().writeLog("--------------------");
+                    this.getComponents().writeLog("- Установка RustDesk завершена.");
+                    this.getComponents().writeLog("- Настройка RustDesk завершена.");
+                    this.getComponents().writeLog("");
+                    this.getComponents().writeLog("- Вы можете завершить работу данного приложения.");
+                    this.getComponents().writeLog("--------------------");
+
                     RustDeskUiUtility.updateStatus(this.getComponents().getRustDeskInstallUI().getConfigArea().getStatusLabel(), "Настройка завершена.");
                     this.thread.cancel(true);
                 }
