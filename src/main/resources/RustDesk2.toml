@@ -2,11 +2,7 @@ rendezvous_server = 'rs-ny.rustdesk.com:21116'
 nat_type = 1
 serial = 0
 unlock_pin = ''
-trusted_devices = '00rJ9zdWnpbXNL04FzQjPHl44k'
+trusted_devices = ''
 
 [options]
-relay-server = 'rust.funtime.network'
 av1-test = 'Y'
-api-server = 'https://rust.funtime.network'
-custom-rendezvous-server = 'rust.funtime.network'
-key = 'XqVr4NcaZHovdbVITxcxexuqfLGv9IkNopevLCJhXHc='
