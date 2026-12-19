@@ -1,11 +1,11 @@
-package su.funtime.rustdesk.ui.components;
+package su.freaktime.rustdesk.ui.components;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
-import su.funtime.rustdesk.core.InstallRustDeskManager;
-import su.funtime.rustdesk.core.utils.WindowsUtils;
-import su.funtime.rustdesk.ui.config.ConfigArea;
-import su.funtime.rustdesk.ui.utils.RustDeskUiUtility;
+import su.freaktime.rustdesk.core.InstallRustDeskManager;
+import su.freaktime.rustdesk.core.utils.WindowsUtils;
+import su.freaktime.rustdesk.ui.config.ConfigArea;
+import su.freaktime.rustdesk.ui.utils.RustDeskUiUtility;
 
 import javax.swing.*;
 import java.awt.*;

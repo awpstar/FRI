@@ -1,11 +1,10 @@
-package su.funtime.rustdesk;
+package su.freaktime.rustdesk;
 
 import jiconfont.icons.google_material_design_icons.GoogleMaterialDesignIcons;
-import su.funtime.rustdesk.core.process.WindowsTaskManager;
-import su.funtime.rustdesk.ui.config.ConfigArea;
-import su.funtime.rustdesk.ui.components.RustDeskComponents;
-import su.funtime.rustdesk.ui.components.RustDeskInstallUI;
-import su.funtime.rustdesk.ui.models.UiButton;
+import su.freaktime.rustdesk.ui.config.ConfigArea;
+import su.freaktime.rustdesk.ui.components.RustDeskComponents;
+import su.freaktime.rustdesk.ui.components.RustDeskInstallUI;
+import su.freaktime.rustdesk.ui.models.UiButton;
 
 import javax.swing.*;
 import java.awt.*;

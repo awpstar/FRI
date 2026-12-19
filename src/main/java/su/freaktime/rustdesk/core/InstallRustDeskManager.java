@@ -1,9 +1,9 @@
-package su.funtime.rustdesk.core;
+package su.freaktime.rustdesk.core;
 
 import lombok.AllArgsConstructor;
-import su.funtime.rustdesk.core.boot.PlatformInstaller;
-import su.funtime.rustdesk.core.platform.WindowsPlatform;
-import su.funtime.rustdesk.ui.components.RustDeskComponents;
+import su.freaktime.rustdesk.core.boot.PlatformInstaller;
+import su.freaktime.rustdesk.core.platform.WindowsPlatform;
+import su.freaktime.rustdesk.ui.components.RustDeskComponents;
 
 @AllArgsConstructor
 public class InstallRustDeskManager {

@@ -1,4 +1,4 @@
-package su.funtime.rustdesk.core.process;
+package su.freaktime.rustdesk.core.process;
 
 import java.io.BufferedReader;
 import java.io.File;

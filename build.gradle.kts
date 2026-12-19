@@ -3,7 +3,7 @@ plugins {
     id("com.gradleup.shadow") version "8.3.0"
 }
 
-group = "su.funtime.rustdesk"
+group = "su.freaktime.rustdesk"
 version = "1.0-SNAPSHOT"
 
 repositories {
@@ -23,7 +23,7 @@ dependencies {
 tasks.jar {
     manifest {
         attributes(
-            "Main-Class" to "su.funtime.rustdesk.RustDeskInstaller",
+            "Main-Class" to "su.freaktime.rustdesk.RustDeskInstaller",
             "Implementation-Title" to project.name
         )
     }
@@ -39,7 +39,7 @@ tasks {
     }
 
     shadowJar {
-        archiveBaseName.set("FunRustDesk")
+        archiveBaseName.set("FreakRustDesk")
         archiveVersion.set("")
         archiveClassifier.set("")
     }

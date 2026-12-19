@@ -1,10 +1,10 @@
-package su.funtime.rustdesk.core.boot;
+package su.freaktime.rustdesk.core.boot;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
-import su.funtime.rustdesk.ui.components.RustDeskComponents;
-import su.funtime.rustdesk.ui.utils.RustDeskUiUtility;
+import su.freaktime.rustdesk.ui.components.RustDeskComponents;
+import su.freaktime.rustdesk.ui.utils.RustDeskUiUtility;
 
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;

@@ -1,4 +1,4 @@
-package su.funtime.rustdesk.core.boot;
+package su.freaktime.rustdesk.core.boot;
 
 public interface PlatformInstaller {
 

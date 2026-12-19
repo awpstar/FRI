@@ -1,8 +1,8 @@
-package su.funtime.rustdesk.ui.config;
+package su.freaktime.rustdesk.ui.config;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
-import su.funtime.rustdesk.ui.models.UiButton;
+import su.freaktime.rustdesk.ui.models.UiButton;
 
 import javax.swing.*;
 import java.awt.*;

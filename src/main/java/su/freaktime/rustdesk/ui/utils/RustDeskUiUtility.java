@@ -1,9 +1,9 @@
-package su.funtime.rustdesk.ui.utils;
+package su.freaktime.rustdesk.ui.utils;
 
 import jiconfont.icons.google_material_design_icons.GoogleMaterialDesignIcons;
 import jiconfont.swing.IconFontSwing;
 import lombok.experimental.UtilityClass;
-import su.funtime.rustdesk.ui.config.ConfigArea;
+import su.freaktime.rustdesk.ui.config.ConfigArea;
 
 import javax.swing.*;
 import java.awt.*;

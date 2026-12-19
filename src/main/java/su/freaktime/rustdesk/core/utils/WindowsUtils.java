@@ -1,4 +1,4 @@
-package su.funtime.rustdesk.core.utils;
+package su.freaktime.rustdesk.core.utils;
 
 import lombok.experimental.UtilityClass;
 

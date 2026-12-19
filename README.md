@@ -1,4 +1,4 @@
-# FunRustDesk 🚀
+# FreakRustDesk 🚀
 
 Быстрая установка RustDesk для прохождения проверки.
 
@@ -7,8 +7,8 @@
 Следуйте этим простым шагам:
 
 1.  **Скачайте** последнюю версию установщика:
-    - `FunRustDesk.jar`
-    - или `FunRustDeskInstall.exe`
+    - `FreakRustDesk.jar`
+    - или `FreakRustDeskInstall.exe`
 
 2.  **Запустите** скачанный файл двойным щелчком мыши.
 

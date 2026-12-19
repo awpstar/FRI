@@ -1,13 +1,13 @@
-package su.funtime.rustdesk.core.platform;
+package su.freaktime.rustdesk.core.platform;
 
-import su.funtime.rustdesk.RustDeskInstaller;
-import su.funtime.rustdesk.core.boot.Platform;
-import su.funtime.rustdesk.core.boot.PlatformInstaller;
-import su.funtime.rustdesk.core.process.WindowsTaskManager;
-import su.funtime.rustdesk.core.utils.PlatformUtils;
-import su.funtime.rustdesk.core.utils.WindowsUtils;
-import su.funtime.rustdesk.ui.components.RustDeskComponents;
-import su.funtime.rustdesk.ui.utils.RustDeskUiUtility;
+import su.freaktime.rustdesk.RustDeskInstaller;
+import su.freaktime.rustdesk.core.boot.Platform;
+import su.freaktime.rustdesk.core.boot.PlatformInstaller;
+import su.freaktime.rustdesk.core.process.WindowsTaskManager;
+import su.freaktime.rustdesk.core.utils.PlatformUtils;
+import su.freaktime.rustdesk.core.utils.WindowsUtils;
+import su.freaktime.rustdesk.ui.components.RustDeskComponents;
+import su.freaktime.rustdesk.ui.utils.RustDeskUiUtility;
 
 import javax.swing.*;
 import java.io.IOException;
@@ -149,11 +149,11 @@ public class WindowsPlatform extends Platform implements PlatformInstaller {
                     this.safeStart();
                     this.getComponents().writeLog("--------------------");
                     this.getComponents().writeLog(
-                            ",------.,--. ,--.,--.  ,--.,--------.,--.,--.   ,--.,------. \n" +
-                            "|  .---'|  | |  ||  ,'.|  |'--.  .--'|  ||   `.'   ||  .---' \n" +
-                            "|  `--, |  | |  ||  |' '  |   |  |   |  ||  |'.'|  ||  `--,  \n" +
-                            "|  |`   '  '-'  '|  | `   |   |  |   |  ||  |   |  ||  `---. \n" +
-                            "`--'     `-----' `--'  `--'   `--'   `--'`--'   `--'`------'"
+                            ",------.,------. ,------.  ,---.  ,--. ,--.,--------.,--.,--.   ,--.,------. \n" +
+                            "|  .---'|  .--. '|  .---' '  O  ' |  .'   /'--.  .--'|  ||   `.'   ||  .---' \n" +
+                            "|  `--, |  '--'.'|  `--,  |  .-.  |  .   '    |  |   |  ||  |'.'|  ||  `--,  \n" +
+                            "|  |`   |  |'  ' |  `---. |  | |  |  |'   '   |  |   |  ||  |   |  ||  `---. \n" +
+                            "`--'    `--' '--'`------' `--' `--'`--' '--'  `--'   `--'`--'   `--'`------'"
                     );
                     this.getComponents().writeLog("--------------------");
                     this.getComponents().writeLog("- Установка RustDesk завершена.");

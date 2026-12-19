@@ -1,12 +1,12 @@
-package su.funtime.rustdesk.ui.components;
+package su.freaktime.rustdesk.ui.components;
 
 import com.formdev.flatlaf.FlatLightLaf;
 import jiconfont.icons.google_material_design_icons.GoogleMaterialDesignIcons;
 import jiconfont.swing.IconFontSwing;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
-import su.funtime.rustdesk.ui.config.ConfigArea;
-import su.funtime.rustdesk.ui.utils.RustDeskUiUtility;
+import su.freaktime.rustdesk.ui.config.ConfigArea;
+import su.freaktime.rustdesk.ui.utils.RustDeskUiUtility;
 
 import javax.swing.*;
 import javax.swing.border.EmptyBorder;
@@ -31,7 +31,7 @@ public class RustDeskInstallUI {
         panel.setBorder(new EmptyBorder(20, 30, 20, 30));
         panel.setPreferredSize(new Dimension(this.screen.getWidth(), 85));
 
-        JLabel titleLabel = new JLabel("FunTime");
+        JLabel titleLabel = new JLabel("FreakTime");
         titleLabel.setForeground(Color.WHITE);
         titleLabel.setFont(new Font("Segoe UI", Font.BOLD, 28));
 
@@ -111,7 +111,7 @@ public class RustDeskInstallUI {
     public void setupMaterialDesign() {
         FlatLightLaf.setup();
         IconFontSwing.register(GoogleMaterialDesignIcons.getIconFont());
-        this.screen.setTitle("FunTime - Установка RustDesk");
+        this.screen.setTitle("FreakTime - Установка RustDesk");
         this.screen.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         this.screen.setSize(800, 700);
         this.screen.setLocationRelativeTo(null);
